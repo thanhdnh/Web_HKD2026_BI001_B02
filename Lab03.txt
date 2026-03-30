@@ -1,0 +1,21 @@
+1/ Xây dựng hàm sinh ngẫu nhiên một mảng gồm 20 
+số nguyên từ 1 đến 100, có thể lưu vào mảng.
+2/ Xây dựng hàm tính tổng các số đã sinh ở câu 1
+3/ Xây dựng hàm sắp xếp các số ở câu 1
+4/ Xây dựng hàm tìm kiếm nhị phân BinSearch để
+tìm một phần tử có giá trị x trong mảng ở câu 1.
+5/ Chia mảng đã sắp xếp theo thứ tự tăng ở câu 3
+thành 4 phần bằng nhau (mỗi phần chứa 5 phần tử).
+Hãy xác định tứ phân vị của một phần tử x đã cho.
+6/ Xây dựng hàm sinh ngẫu nhiên thứ tự của các
+phần tử đã sắp xếp ở câu 3 (tương tự shuffle). 
+7/ Xác định các chỉ số thống kê trên mảng câu 1:
+min, max, mean, median, variance.
+8/ Chia khoảng giá trị từ min đến max thành 10
+khoảng đều nhau. Xác định số phần tử nằm trong
+mỗi khoảng (histogram).
+9/ Giả sử cần loại bỏ 10% outliers bằng cách lấy
+theo giá trị trung tâm từ mean. Hãy xác định cách
+phần tử sau khi loại outliers.
+10/ Kiểm tra dữ liệu sinh ra có xấp xỉ gần với
+normal distribution hay không.
